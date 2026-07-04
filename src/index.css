@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sleek-bg: #05060b;
+  --color-sleek-card: #0a0c14;
+  --color-sleek-border: rgba(255, 255, 255, 0.05);
+  --color-sleek-border-hover: rgba(255, 255, 255, 0.1);
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+@layer base {
+  body {
+    background-color: #05060b;
+    color: #f1f5f9;
+  }
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #05060b;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Premium Glow Effects */
+.sleek-glow-indigo {
+  box-shadow: 0 0 15px rgba(99, 102, 241, 0.15);
+}
+.sleek-glow-purple {
+  box-shadow: 0 0 15px rgba(168, 85, 247, 0.15);
+}
+.sleek-glow-pink {
+  box-shadow: 0 0 15px rgba(236, 72, 153, 0.15);
+}
+.sleek-glow-emerald {
+  box-shadow: 0 0 15px rgba(16, 185, 129, 0.15);
+}
+.sleek-glass {
+  background: rgba(10, 12, 20, 0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}

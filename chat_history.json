@@ -1,0 +1,40 @@
+{
+  "conversations": [
+    {
+      "id": "conv-1783146676146-byub",
+      "userId": "std-902",
+      "title": "What is wave-particle duality?",
+      "createdAt": "2026-07-04T06:31:16.146Z",
+      "updatedAt": "2026-07-04T06:31:18.482Z",
+      "isPinned": false,
+      "isFavorite": false,
+      "isArchived": false,
+      "messageCount": 2,
+      "lastMessageText": "Wave-particle duality is a foundational principle of quantum physics that challenges our classical u"
+    }
+  ],
+  "messages": [
+    {
+      "id": "msg-1783146676153-u5qd",
+      "conversationId": "conv-1783146676146-byub",
+      "role": "user",
+      "text": "What is wave-particle duality?",
+      "timestamp": "12:01 pm"
+    },
+    {
+      "id": "msg-1783146678482-hq9a",
+      "conversationId": "conv-1783146676146-byub",
+      "role": "model",
+      "text": "Wave-particle duality is a foundational principle of quantum physics that challenges our classical understanding of the physical world. Here is a detailed breakdown of this concept:\n\n### Defining Wave-Particle Duality\nAt its core, wave-particle duality describes the physical phenomenon where every quantum entity—such as electrons, photons, or atoms—exhibits characteristics of both **waves** and **particles**. \n\nIn the classical world, we are accustomed to clear distinctions:\n*   **Particles** are discrete, localized objects (like a marble or a grain of sand).\n*   **Waves** are distributed disturbances that propagate through space (like ripples on a pond or sound waves).\n\nQuantum mechanics, however, asserts that these categories are not mutually exclusive at the atomic and subatomic levels.\n\n### The Role of Measurement\nThe most critical aspect of this duality is that an object's behavior is intrinsically linked to the experimental setup or the act of measurement. \n\n*   **Context-Dependent Behavior:** Depending on how a quantum object is measured, it will manifest either wave-like properties (such as interference patterns) or particle-like properties (such as localized impacts on a detector).\n*   **The Observer Effect:** The duality suggests that quantum objects do not possess a fixed, single-state identity until they are measured. Instead, the experimental apparatus forces the object to \"choose\" a manifestation. If you design an experiment to detect a particle, you will see a particle; if you design an experiment to observe wave interference, you will see a wave.\n\n### Why This Matters\nThis concept is fundamental because it implies that the universe at the smallest scale does not behave like the macroscopic world we observe daily. Before measurement, quantum entities exist in a state of probability or superposition, where they cannot be strictly categorized as one or the other. It is only through the interaction with a measurement device that the duality is resolved into a specific, observable outcome.",
+      "timestamp": "12:01 pm",
+      "citations": [
+        {
+          "documentName": "Quantum_Physics_101.txt",
+          "paragraph": "One key concept is wave-particle duality: particles exhibit both wave-like and particle-like properties depending on how they are measured.",
+          "pageNumber": 3,
+          "confidence": 0.6666666666666666
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "LearnIQ",
+  "description": "Learn Smarter, Think Faster, Achieve More. A premium full-stack AI-powered Smart Education Platform featuring interactive tutoring, RAG textbook search, visual CNN solvers, and personalized study planners.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
